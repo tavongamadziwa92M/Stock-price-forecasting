@@ -1,0 +1,82 @@
+# .gitignore for Stock Price Forecasting AI Agent
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Data and Cache
+*.csv
+*.xlsx
+*.parquet
+data/
+cache/
+__pycache__/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Tests
+.pytest_cache/
+htmlcov/
+
+# Documentation
+site/
+docs/_build/
+
+# OS
+Thumbs.db
+.DS_Store
+*.bak
+
+# Git
+.git/
+.gitignore
